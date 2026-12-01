@@ -23,3 +23,5 @@ k8s
 *.md
 Dockerfile
 .dockerignore
+*.bat
+.gitattributes
